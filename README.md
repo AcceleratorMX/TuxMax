@@ -1,6 +1,6 @@
 # TuxMax
 
-**Real-time system monitoring on your AIO cooler's LCD display.**
+**Real-time system monitoring on your Enermax AIO cooler's LCD display.**
 
 TuxMax is a lightweight Linux daemon + GUI that pushes live CPU/GPU temperatures and fan RPM data to the built-in LCD screen on compatible AIO liquid coolers.
 
@@ -10,7 +10,7 @@ TuxMax is a lightweight Linux daemon + GUI that pushes live CPU/GPU temperatures
 
 | Cooler | VID:PID | Status |
 |---|---|---|
-| Enermax LIQMAXFLO SR 360 | `2E3C:0A12` | ✅ Tested |
+| Enermax ETS-T41 Digital ARGB (ETS-T41D-ARGB) | `2E3C:0A12` | ✅ Tested |
 
 > **Note:** Other Enermax models sharing the same HID protocol will likely work.
 > If you have a different AIO with an LCD screen, feel free to open an issue — PRs welcome!
@@ -35,7 +35,7 @@ TuxMax is a lightweight Linux daemon + GUI that pushes live CPU/GPU temperatures
 ### Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/TuxMax.git
+git clone https://github.com/AcceleratorMX/TuxMax.git
 cd TuxMax
 sudo ./install.sh
 ```

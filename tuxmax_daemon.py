@@ -6,7 +6,7 @@ Reads system sensor data (CPU/GPU temperatures, fan RPM) via lm-sensors
 and sends it to a USB HID LCD device for real-time display.
 
 Supported devices:
-    - Enermax LIQMAXFLO SR 360 (VID 0x2E3C / PID 0x0A12)
+    - Enermax ETS-T41 Digital ARGB (ETS-T41D-ARGB), VID 0x2E3C / PID 0x0A12
 
 Configuration is loaded from ~/.config/tuxmax/config.json and is
 hot-reloaded whenever the file changes on disk.
