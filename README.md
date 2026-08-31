@@ -11,6 +11,7 @@ TuxMax is a lightweight Linux daemon + GUI that pushes live CPU/GPU temperatures
 | Cooler | VID:PID | Status |
 |---|---|---|
 | Enermax ETS-T41 Digital ARGB (ETS-T41D-ARGB) | `2E3C:0A12` | ✅ Tested |
+| Enermax ETS-TD60 Digital ARGB (ETS-TD60D) | `2E3C:0A12` | ✅ Tested |
 
 > **Note:** Other Enermax models sharing the same HID protocol will likely work.
 > If you have a different AIO with an LCD screen, feel free to open an issue — PRs welcome!
